@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports</title>
+    <style>
+        body {
+            background: url("download(2).jpg") no-repeat center center/cover;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+
+        nav {
+            background: rgba(0, 0, 0, 0.7);
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .sports-main {
+            padding: 20px;
+        }
+
+        h1,
+        h2,
+        h3 {
+            margin-bottom: 15px;
+        }
+
+        .sports-flex {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .cricket-back,
+        .ct-back {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .cricket-back {
+            flex: 1;
+            min-width: 400px;
+        }
+
+        .ct-back {
+            flex: 1;
+            min-width: 400px;
+        }
+
+        iframe {
+            border-radius: 10px;
+        }
+
+        .match-schedule {
+            display: flex;
+            justify-content: space-between;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .background2 {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px;
+            border-radius: 8px;
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .others-back {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+
+        .others-videos {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        .next-btn {
+            display: inline-block;
+            margin-top: 30px;
+            background: #ff6600;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s ease;
+        }
+
+        .next-btn:hover {
+            background: #cc5200;
+        }
+
+        .extra-links {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 20px;
+            margin-top: 30px;
+            border-radius: 10px;
+        }
+
+        .extra-links a {
+            display: inline-block;
+            color: #ffcc00;
+            text-decoration: none;
+            margin: 8px 12px;
+            font-weight: bold;
+        }
+
+        .extra-links a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div><a href="index.html">The Newsroom</a></div>
+        <div>
+            <a href="highlights.html">News</a>
+            <a href="entertainments.html">Entertainment</a>
+            <a href="sport.html">Sports</a>
+            <a href="contacts.html">Contact</a>
+        </div>
+    </nav>
+
+    <div class="sports-main">
+        <h1>Sports Updates</h1>
+        <div class="sports-flex">
+            <div class="cricket-back">
+                <h2>Cricket Highlights</h2>
+                <iframe width="300" height="315" src="https://www.youtube.com/embed/UJzKMQ74eMY?si=Zp_H4JnP_f8UtMoc" allowfullscreen></iframe>
+                <iframe width="300" height="315" src="https://www.youtube.com/embed/0SfPw3Y2Flc?si=sOrNq9cejNUQm0yG" allowfullscreen></iframe>
+                <iframe width="300" height="315" src="https://www.youtube.com/embed/tJVI_V2oOFc" allowfullscreen></iframe>
+                <iframe width="300" height="315" src="https://youtube.com/embed/8j_dr3nHILM?si=VkcKZTcRp91_X--W" allowfullscreen></iframe>
+                <iframe width="600" height="315" src="https://youtube.com/embed/CmD24xyamMM?si=mtmJ-XQ_uBQiCa7K" allowfullscreen></iframe>
+            </div>
+
+            <div class="ct-back">
+                <h2>Champions Trophy 2025 Schedule</h2>
+                <div class="match-schedule">
+                    <div class="background2">
+                        <h3>Group A</h3>
+                        <p>India vs. South Africa (June 1)</p>
+                        <p>Pakistan vs. Bangladesh (June 1)</p>
+                        <p>India vs. Pakistan (June 4)</p>
+                        <p>South Africa vs. Bangladesh (June 4)</p>
+                    </div>
+                    <div class="background2">
+                        <h3>Group B</h3>
+                        <p>Australia vs. England (June 2)</p>
+                        <p>New Zealand vs. West Indies (June 2)</p>
+                        <p>Australia vs. New Zealand (June 5)</p>
+                        <p>England vs. West Indies (June 5)</p>
+                    </div>
+                </div>
+                <div class="background2" style="margin-top: 15px; text-align:center;">
+                    <h3>Semi-Finals</h3>
+                    <p>Winner A vs Runner-up B (June 8)</p>
+                    <p>Winner B vs Runner-up A (June 9)</p>
+                    <h3>Final</h3>
+                    <p>Winner SF1 vs Winner SF2 (June 11)</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="others-back">
+            <h2>Other Sports Highlights</h2>
+            <div class="others-videos">
+                <iframe width="370" height="275" src="https://www.youtube.com/embed/2PqXxvvXums?si=gKAcYs6cSLYWbqhj" allowfullscreen></iframe>
+                <iframe width="370" height="275" src="https://youtube.com/embed/mmeLCAP74KA?si=sLyDq86XTSFW7Fju" allowfullscreen></iframe>
+                <iframe width="370" height="275" src="https://www.youtube.com/embed/0_qTxNIQy7I?si=NTVTZzAlS_Zyxycz" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="extra-links">
+            <h2>More Sports News</h2>
+            <a href="https://www.espncricinfo.com/" target="_blank">ESPN Cricinfo</a>
+            <a href="https://www.skysports.com/" target="_blank">Sky Sports</a>
+            <a href="https://www.fifa.com/" target="_blank">FIFA</a>
+            <a href="https://www.icc-cricket.com/" target="_blank">ICC</a>
+            <a href="https://www.olympic.org/" target="_blank">Olympics</a>
+        </div>
+
+        <a href="contacts.html" class="next-btn">Contact Me</a>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entertainment</title>
+    <style>
+        body {
+            background: url("download(5).jpg") no-repeat center center/cover;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav {
+            background: rgba(0, 0, 0, 0.7);
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            margin: 0 15px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .ent-main {
+            padding: 20px;
+            text-align: center;
+            color: white;
+        }
+
+        h1 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .video-section {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        iframe {
+            border-radius: 10px;
+        }
+
+        .content-flex {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+
+        .quran,
+        .dramas {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 15px;
+            border-radius: 10px;
+            color: white;
+        }
+
+        .quran {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .dramas {
+            flex: 2;
+            min-width: 400px;
+        }
+
+        .sports-btn {
+            display: inline-block;
+            margin-top: 30px;
+            background: #ff6600;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s ease;
+        }
+
+        .sports-btn:hover {
+            background: #cc5200;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div><a href="index.html">The Newsroom</a></div>
+        <div>
+            <a href="highlights.html">News</a>
+            <a href="entertainments.html">Entertainment</a>
+            <a href="sport.html">Sports</a>
+            <a href="contacts.html">Contact</a>
+        </div>
+    </nav>
+
+    <div class="ent-main">
+        <h1>Entertainment</h1>
+
+        <div class="video-section">
+            <iframe width="470" height="315" src="https://www.youtube.com/embed/v2lhacmpjts?si=vz0oTYjeChoIGD9M" allowfullscreen></iframe>
+            <iframe width="470" height="315" src="https://www.youtube.com/embed/1n8OHOb1UnE?si=4WOGmTmTpW2bfG49" allowfullscreen></iframe>
+            <iframe width="470" height="315" src="https://www.youtube.com/embed/kAcalwor4gQ?si=XDSDBWlqnd3VsWhI" allowfullscreen></iframe>
+            <iframe width="470" height="315" src="https://www.youtube.com/embed/4chBYjfz0QM?si=jLT7-kP0ULDMKIXg" allowfullscreen></iframe>
+            <iframe width="470" height="315" src="https://www.youtube.com/embed/ia1DNO7Y8kU?si=acBd9Ub0_LF5X7Ge" allowfullscreen></iframe>
+            <iframe width="470" height="315" src="https://www.youtube.com/embed/WnWJ_XsiRxM?si=zFWiFGOKJtQCS8P3" allowfullscreen></iframe>
+        </div>
+
+        <div class="content-flex">
+            <div class="quran">
+                <h2>Read Quran</h2>
+                <iframe src="https://tasleemalquran.com/wp-content/uploads/2021/09/1.pdf" width="100%" height="600px"></iframe>
+            </div>
+
+            <div class="dramas">
+                <h2>Dramas</h2>
+                <iframe width="400" height="300" src="https://www.youtube.com/embed/HnRtFlq2Uec?si=DbsF_IloUOM4qHma" allowfullscreen></iframe>
+                <iframe width="400" height="300" src="https://www.youtube.com/embed/6wC54DB1sR4?si=Kxa0OQBkSnRlfX-i" allowfullscreen></iframe>
+                <iframe width="400" height="300" src="https://www.youtube.com/embed/c9mRWfxf_R0?si=Y_TmbnwjttGC7J1c" allowfullscreen></iframe>
+                <iframe width="470" height="315" src="https://www.youtube.com/embed/ia1DNO7Y8kU?si=acBd9Ub0_LF5X7Ge" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <a href="sport.html" class="sports-btn">Next Page</a>
+    </div>
+</body>
+
+</html>
